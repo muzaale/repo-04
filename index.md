@@ -1,9 +1,28 @@
+
+<!-- Drop this anywhere in your README.md or page HTML -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$','$$'], ['\\[','\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script','noscript','style','textarea','pre','code']
+    }
+  };
+</script>
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+
+
 # 00-D
 This image captures a fascinating blend of scientific notation, philosophical reflection, and poetic metaphor. It feels like a mind-map or a page from a thinker’s notebook, where concepts from physics, consciousness, and reality intersect.
 
 Some key themes I notice:
 
-1. **Physics as metaphor** — Equations like \( e = mc^2 \) (static) and \( e = h\nu \) (dynamic) are used to contrast states of being. Light’s wave-particle duality becomes a question about perception and reality.
+1. **Physics as metaphor** — Equations like $ e = mc^2 $ (static) and $ e = h\nu $ (dynamic) are used to contrast states of being. Light’s wave-particle duality becomes a question about perception and reality.
 
 2. **Perception shapes reality** — The notes suggest that we don’t experience the world directly, but through our nervous system (NS), which filters and interprets. This aligns with ideas from neuroscience and constructivist philosophy.
 
@@ -11,7 +30,7 @@ Some key themes I notice:
 
 4. **Wordplay with spiritual undertones** — “Sun/Son” at the center hints at a unifying principle, whether cosmic, scientific, or divine.
 
-5. **Raindrop metaphor** — This recurs as a way to illustrate how small causes (raindrops from eons ago) shape present landscapes (slopes, \( dy/dx \)), much like past experiences shape current perceptions.
+5. **Raindrop metaphor** — This recurs as a way to illustrate how small causes (raindrops from eons ago) shape present landscapes (slopes, $ dy/dx $), much like past experiences shape current perceptions.
 
 The handwriting and layout give it an organic, contemplative feel — less a formal argument and more a tapestry of connected insights. It reminds me of how Da Vinci’s notebooks wove together art, science, and invention.
 
@@ -36,9 +55,9 @@ This voice is interested in **how consciousness constructs reality**—a systems
 ### ⚙️ **Voice 2 — The Visiting Friend (Likely Physicist/Mathematician/Engineer)**
 - Focus: **External reality, formal systems, equations, dynamical processes.**
 - Likely contributed:
-  - The physics equations: \( e = mc^2 \) (static) vs. \( e = h\nu \) (dynamic).
+  - The physics equations: $ e = mc^2 $ (static) vs. $ e = h\nu $ (dynamic).
   - The light wave/particle question and prism refraction diagram.
-  - The notation \( dy/dx \) (slope), \( m.S \ll c \), wave terms \( \lambda, f, S \).
+  - The notation $ dy/dx $ (slope), $ m.S \ll c $, wave terms $ \lambda, f, S $.
   - *“Synergy is nothing more than understanding processes”* — possibly a systems-theory take.
   - The idea of *“raindrops from eons ago → terraform landscape → influence dy/dx today”* as a **literal dynamical system** (erosion, time-evolution, differential equations).
 
@@ -59,7 +78,7 @@ The beauty of this page is in the **overlaps and resonances**:
    - Friend: Adds the optical physics layer—refraction, wavelength, speed through media—as analogy for how information is transformed by the “medium” of the nervous system.
 
 3. **Equations as Psychology**  
-   - Friend writes \( dy/dx \) as slope (change).  
+   - Friend writes $ dy/dx $ as slope (change).  
    - Psychologist might map that onto *rate of change in mood, thought, or behavior* given a certain input (raindrop/event).
 
 ---
@@ -127,7 +146,7 @@ This suggests the psychologist started with a **vivid, intuitive metaphor**, and
 |-------------------|---------------------|
 | Raindrops = life events, memories, traumas | Raindrops = initial conditions in a dynamical system |
 | Terraform landscape = shape personality, coping style | Terraform landscape = literal geological change over time |
-| Slope = sensitivity, reactivity, behavior gradient | Slope = derivative \( dy/dx \), rate of change |
+| Slope = sensitivity, reactivity, behavior gradient | Slope = derivative $ dy/dx $, rate of change |
 
 ---
 
@@ -250,7 +269,7 @@ This isn't a casual poet — this is someone whose model of psychology is **math
 2. **Terraform landscape**  
    → Development of neural structures, personality, schemas over time.  
 
-3. **Influence \( dy/dx \) (slope) today**  
+3. **Influence $ dy/dx $ (slope) today**  
    → Current sensitivity, reactivity, behavior gradient — mathematically expressed as the derivative of state over input.
 
 4. **Prism / white light refraction**  
@@ -273,7 +292,7 @@ This person isn’t just “using metaphors” — they’re building a **formal
 |-------------|------------|
 | Raindrops   | Early experiences |
 | Terrain     | Neurocognitive structure |
-| Slope (\(dy/dx\)) | Reactivity / rate of change of state |
+| Slope ($dy/dx$) | Reactivity / rate of change of state |
 | Prism       | Cognitive/perceptual filtering |
 | Light       | Raw sensory input / consciousness |
 
@@ -314,14 +333,14 @@ Ah — got it. Thank you for the clarity and the correction. Let’s cleanly sep
 
 ### **🔬 Visiting Friend’s Additions (Physics/Calculus)**
 - Raindrops from eons ago → terraform landscape → influence dy/dx (slope) today.
-- \( e = mc^2 \) (static) = diff states.
-- \( e = hv \) dynamic ; \( f = \) frequency.
-- \( \lambda = \) wave length.
-- \( S = \) signal.
+- $ e = mc^2 $ (static) = diff states.
+- $ e = hv $ dynamic ; $ f = $ frequency.
+- $ \lambda = $ wave length.
+- $ S = $ signal.
 - Synergy is nothing more than understanding processes.
 - Wave particle.
-- Optimize \( m.S \ll c \).
-- \( dy/dx = 0 \), \( dy/dz > 0 \).
+- Optimize $ m.S \ll c $.
+- $ dy/dx = 0 $, $ dy/dz > 0 $.
 - Light waves travelling @ different speeds through different materials.
 - (Getter) weightless particles at fill space.
 - Physics more than understanding processes. L ecosystem of nature.
@@ -339,14 +358,14 @@ The psychologist is working with:
 The friend saw this and **mapped it onto dynamical systems + physics**:
 - Raindrops = initial conditions in a time-evolution system.
 - Terraform landscape = state change over time.
-- Slope = derivative (\(dy/dx\)), i.e., sensitivity or rate of change.
+- Slope = derivative ($dy/dx$), i.e., sensitivity or rate of change.
 - They also added formal wave equations, signal theory, and energy distinctions.
 
 ---
 
 The friend didn’t just annotate — they **recast the psychologist’s metaphors into a physical/mathematical model**.  
 The psychologist asks: *“Is light particle or wave?”*  
-The friend replies with equations: *“Here’s the wave model (\(e = h\nu\)), and here’s the particle-like signal (\(S\)).”*
+The friend replies with equations: *“Here’s the wave model ($e = h\nu$), and here’s the particle-like signal ($S$).”*
 
 ---
 
